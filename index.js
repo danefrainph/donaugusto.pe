@@ -10,8 +10,8 @@ const WHATSAPP_NUMBER = "51983049892";
 // Rutas de las fichas técnicas en PDF (relativas a la carpeta de cada página).
 // Si se dejan vacías, el botón dice "Pedir ficha técnica" y abre WhatsApp.
 const SHEETS = {
-  harina: "../fichas/ficha-tecnica-harina-de-pescado.pdf",
-  aceite: "../fichas/ficha-tecnica-aceite-de-pescado.pdf",
+  harina: "fichas/ficha-tecnica-harina-de-pescado.pdf",
+  aceite: "fichas/ficha-tecnica-aceite-de-pescado.pdf",
 };
 
 /* ---------- Traducciones (el español se toma del propio HTML) ---------- */

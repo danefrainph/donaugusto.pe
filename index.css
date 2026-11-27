@@ -120,7 +120,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- Portada (todas las páginas) ---------- */
 .hero { position: relative; isolation: isolate; color: #fff; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding-top: calc(var(--header-h) + clamp(24px, 4vw, 48px)); padding-bottom: clamp(40px, 5vw, 64px); }
-.hero__bg { position: absolute; inset: 0; z-index: -1; background: var(--ink) url("../images/hero.jpg") 30% 55% / cover no-repeat; }
+.hero__bg { position: absolute; inset: 0; z-index: -1; background: var(--ink) url("images/hero.jpg") 30% 55% / cover no-repeat; }
 .hero__bg::after { content: ""; position: absolute; inset: 0; background:
     linear-gradient(90deg, rgba(1,32,79,.9) 0%, rgba(1,32,79,.68) 50%, rgba(1,32,79,.45) 100%),
     linear-gradient(0deg, rgba(1,32,79,.9) 0%, rgba(1,32,79,0) 35%); }

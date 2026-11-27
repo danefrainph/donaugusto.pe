@@ -1,12 +1,11 @@
 # Don Augusto – Sitio web (3 páginas)
 
-Abre `index.html` (raíz): redirige a la página de inicio.
+Abre `index.html` (raíz): es la página de inicio.
 
 ```
 donaugusto-web/
-├── index.html            → redirige a inicio/
+├── index.html · index.css · index.js → inicio
 ├── images/               → imágenes compartidas (hero.jpg, harina.jpg, aceite.jpg, favicon)
-├── inicio/               → index.html · index.css · index.js
 ├── sobre-nosotros/       → index.html · index.css · index.js
 └── productos/            → index.html · index.css · index.js
 ```
