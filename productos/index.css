@@ -233,6 +233,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .footer__grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; padding-bottom: 48px; }
 .footer__brand .wordmark { display: inline-block; margin-bottom: 14px; }
 .footer__brand p { max-width: 32ch; }
+.footer__address { font-style: normal; max-width: 28ch; }
 .site-footer h4 { color: #fff; font-size: var(--step-0); font-weight: 650; margin-bottom: 14px; }
 .site-footer ul { display: grid; gap: 8px; }
 .site-footer ul a { text-decoration: none; }
