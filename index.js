@@ -87,9 +87,9 @@ const EN = {
   "quote.title": "Request your quote", "quote.text": "Fill in the details and review the message. When you send it, WhatsApp opens with your request already written.",
   "quote.preview": "This is how your message will arrive",
   "f.who": "Your details", "f.what": "Your order",
-  "f.company": "Company", "f.name": "Full name", "f.email": "Email", "f.phone": "Phone or WhatsApp", "f.product": "Product", "f.both": "Both",
+  "f.company": "Company", "f.ruc": "RUC / Tax ID", "f.email": "Email", "f.phone": "Phone or WhatsApp", "f.product": "Product", "f.both": "Both",
   "f.volume": "Estimated volume (t)", "f.dest": "Destination country and city", "f.msg": "Message (optional)", "f.submit": "Send via WhatsApp",
-  "err.required": "This field is required.", "err.email": "Enter a valid email, for example name@company.com.",
+  "err.required": "This field is required.", "err.ruc": "Enter your RUC or tax ID.", "err.email": "Enter a valid email, for example name@company.com.",
 
   "foot.tag": "Fish meal and fish oil from the Peruvian sea, wholesale.", "foot.nav": "Navigation", "foot.contact": "Contact",
   "foot.mission": "Our mission", "foot.products": "Our products", "foot.quote": "Get a quote",
@@ -161,7 +161,8 @@ const ZH = {
   "f.who": "您的信息",
   "f.company": "公司",
   "err.required": "此项为必填项。",
-  "f.name": "姓名",
+  "err.ruc": "请输入 RUC 或税号。",
+  "f.ruc": "RUC / 税号",
   "f.email": "电子邮箱",
   "err.email": "请输入有效的邮箱，例如 name@company.com。",
   "f.phone": "电话或 WhatsApp",
@@ -347,6 +348,13 @@ function applyLang(next) {
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === next)));
   try { localStorage.setItem("donaugusto-lang", next); } catch (e) {}
+  // El RUC de 11 dígitos solo se exige en español; en otros idiomas vale cualquier ID fiscal
+  const ruc = document.querySelector('input[name="ruc"]');
+  if (ruc) {
+    if (next === "es") ruc.setAttribute("pattern", "\\s*\\d{11}\\s*");
+    else ruc.removeAttribute("pattern");
+    ruc.inputMode = next === "es" ? "numeric" : "text";
+  }
   updatePreview();
 }
 
@@ -397,7 +405,7 @@ function buildMessage(placeholder = false) {
   const d = Object.fromEntries(new FormData(form));
   const productKey = { harina: "p1.name", aceite: "p2.name", ambos: "f.both" }[d.product];
   const rows = [
-    ["f.company", d.company], ["f.name", d.name], ["f.email", d.email], ["f.phone", d.phone],
+    ["f.company", d.company], ["f.ruc", d.ruc], ["f.email", d.email], ["f.phone", d.phone],
     ["f.product", t(productKey)], ["f.volume", d.volume], ["f.dest", d.dest], ["f.msg", d.msg],
   ]
     .filter(([, v]) => v && String(v).trim())
