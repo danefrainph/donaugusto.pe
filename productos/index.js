@@ -4,8 +4,8 @@
 
 /* ---------- CONFIGURACIÓN (editar aquí y copiar a las 3 carpetas) ---------- */
 // WhatsApp: código de país + número, sin "+" ni espacios.
-// Tomado del saco de harina (943 591 748). Cámbialo si el número de ventas es otro.
-const WHATSAPP_NUMBER = "51943591748";
+// Número de ventas: 983 049 892.
+const WHATSAPP_NUMBER = "51983049892";
 
 // Rutas de las fichas técnicas en PDF (relativas a la carpeta de cada página).
 // Si se dejan vacías, el botón dice "Pedir ficha técnica" y abre WhatsApp.
@@ -78,7 +78,7 @@ const EN = {
   "fh.sand": "Sand", "fh.salt": "Salt and sand", "fh.ffa": "Free fatty acids", "fh.tbvn": "Total volatile basic nitrogen",
   "fh.hist": "Histamine", "fh.antiox": "Antioxidant", "fh.digest": "Digestibility", "fh.mink": "Mink, 0.2%",
   "fh.color": "Color", "fh.smell": "Odor", "fh.texture": "Texture", "fh.green": "Greenish", "fh.brown": "Dark brown", "fh.char": "Characteristic", "fh.powder": "Powder",
-  "fh.pack.t": "Presentation and packaging", "fh.pack.d": "New white laminated polypropylene bags, labeled with company information, weight and lot number. The red circle indicates the presence of antioxidant.",
+  "fh.pack.t": "Presentation and packaging", "fh.pack.d": "New white laminated polypropylene bags, labeled with company information, weight and lot number.",
   "fh.life.t": "Shelf life", "fh.life.v": "6 months", "fh.life.d": "From the date of manufacture. Preserved with ANTAC PLUS A-20 BTA antioxidant to delay fat oxidation.",
   "fh.store.t": "Storage", "fh.store.v": "600 bags per stack", "fh.store.d": "On a polypropylene base, covered with laminated polypropylene sheets, in a clean, dry place protected from contamination.",
   "fh.ship.t": "Transport", "fh.ship.v": "600–700 bags per truck", "fh.ship.d": "On a truck platform, with the load covered by a polypropylene layer to protect it from the environment.",
@@ -232,7 +232,7 @@ const ZH = {
   "fh.texture": "质地",
   "fh.powder": "粉状",
   "fh.pack.t": "规格与包装",
-  "fh.pack.d": "全新白色覆膜聚丙烯编织袋，标有公司信息、重量和批号。红色圆点表示已添加抗氧化剂。",
+  "fh.pack.d": "全新白色覆膜聚丙烯编织袋，标有公司信息、重量和批号。",
   "fh.life.t": "保质期",
   "fh.life.v": "6 个月",
   "fh.life.d": "自生产之日起计算。添加 ANTAC PLUS A-20 BTA 抗氧化剂以延缓油脂氧化。",

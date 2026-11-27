@@ -3,7 +3,7 @@
 Abre `index.html` (raíz): redirige a la página de inicio.
 
 ```
-augussep-web/
+donaugusto-web/
 ├── index.html            → redirige a inicio/
 ├── images/               → imágenes compartidas (hero.jpg, harina.jpg, aceite.jpg, favicon)
 ├── inicio/               → index.html · index.css · index.js
@@ -20,8 +20,7 @@ cotización, pie de página) y al final los propios de esa página. El JS es el 
 - "Cotizar ahora" de cada producto → baja al formulario con ese producto ya elegido.
 
 ## Antes de publicar
-1. WhatsApp: en `index.js` de las 3 carpetas, `WHATSAPP_NUMBER = "51943591748"`
-   (tomado del saco de harina). Cámbialo si el número de ventas es otro.
+1. WhatsApp: en `index.js` de las 3 carpetas, `WHATSAPP_NUMBER = "51983049892"`.
 2. Fichas técnicas: las de harina y aceite están en `fichas/` y enlazadas a sus botones
    "Descargar ficha técnica (PDF)" en la página Productos (rutas en `SHEETS` de los 3 `index.js`).
 3. Productos → la harina y el aceite ya muestran los datos reales de sus fichas.
@@ -29,7 +28,7 @@ cotización, pie de página) y al final los propios de esa página. El JS es el 
 
 ## Fotos
 - `images/hero.jpg`: foto original de la Costa Verde (del PDF), usada de fondo en las tres portadas.
-- `images/harina.jpg` y `images/aceite.jpg`: fotos de los productos (del PDF).
+- `images/harina.jpg`: saco Don Augusto en bodega. `images/aceite.jpg`: foto del PDF.
 
 ## Idiomas
 Español, inglés y chino mandarín (simplificado). El selector ES / EN / 中文 está en el pie de página.
