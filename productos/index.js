@@ -459,6 +459,9 @@ function setupForm() {
     e.preventDefault();
     status.classList.remove("is-ok");
     if (!validate()) { status.textContent = t("msg.check"); return; }
+    // Evento para Google Tag Manager (sin datos personales del formulario)
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: "cotizacion_enviada", producto: form.elements.product.value });
     window.open(waUrl(buildMessage()), "_blank", "noopener");
     status.textContent = t("msg.opened");
     status.classList.add("is-ok");
