@@ -34,8 +34,6 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap"></noscript>
-  <link rel="preload" as="image" href="../images/hero-900.webp" media="(max-width: 600px)" fetchpriority="high">
-  <link rel="preload" as="image" href="../images/hero-1600.webp" media="(min-width: 601px)" fetchpriority="high">
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
@@ -65,7 +63,12 @@
   <main>
     <!-- ============ PORTADA ============ -->
     <section class="hero hero--page">
-      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__bg" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 600px)" srcset="../images/hero-900.webp" width="900" height="600">
+          <img src="../images/hero-1600.webp" alt="" width="1600" height="1067" fetchpriority="high">
+        </picture>
+      </div>
       <div class="wrap">
         <p class="hero__kicker" data-i18n="pr.kicker">Nuestros productos</p>
         <h1 class="hero__title">
