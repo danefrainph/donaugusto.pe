@@ -31,7 +31,11 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Noto+Sans+SC:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap"></noscript>
+  <link rel="preload" as="image" href="images/hero-900.webp" media="(max-width: 600px)" fetchpriority="high">
+  <link rel="preload" as="image" href="images/hero-1600.webp" media="(min-width: 601px)" fetchpriority="high">
   <link rel="stylesheet" href="index.css">
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "Organization", "name": "Don Augusto E.I.R.L.", "alternateName": "Don Augusto", "foundingDate": "2020-08-20", "taxID": "20616779771", "address": {"@type": "PostalAddress", "addressCountry": "PE"}}
@@ -45,7 +49,7 @@
 
   <header class="site-header">
     <div class="wrap header__inner">
-      <a class="wordmark" href="index.html" aria-label="Don Augusto, inicio"><img src="images/logo-don-augusto.svg" alt="Don Augusto" class="logo-img"></a>
+      <a class="wordmark" href="index.html" aria-label="Don Augusto, inicio"><img src="images/logo-don-augusto.svg" alt="Don Augusto" width="2313" height="375" class="logo-img"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
         <span class="sr" data-i18n="nav.menu">Menú</span>
         <i></i><i></i>
@@ -137,7 +141,7 @@
           <h2 data-i18n="about.title">Una empresa peruana que vende lo que conoce: el mar de su costa</h2>
           <p class="lead" data-i18n="about.text">Don Augusto E.I.R.L. nació el 20 de agosto de 2020. Desde entonces abastecemos a empresas que quieren mejorar la calidad de sus alimentos balanceados con insumos pesqueros peruanos. Somos una empresa ecoamigable, comprometida con el cuidado del mar peruano del que provienen nuestros productos.</p>
           <div class="btn-row">
-            <a href="sobre-nosotros/index.html" class="btn btn--signal btn--lg" data-i18n="about.more">Conoce más</a>
+            <a href="sobre-nosotros/index.html" class="btn btn--signal btn--lg"><span data-i18n="about.more">Conoce más</span> <span class="sr" data-i18n="more.about">sobre nosotros</span></a>
           </div>
         </div>
         <aside class="about__mission">
@@ -156,23 +160,23 @@
         </header>
         <div class="cards">
           <article class="card">
-            <div class="card__media"><img src="images/harina.jpg" alt="Saco de harina de pescado de Don Augusto E.I.R.L." width="1200" height="900" loading="lazy"></div>
+            <div class="card__media"><img src="images/harina-800.webp" srcset="images/harina-480.webp 480w, images/harina-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 32px), 380px" alt="Saco de harina de pescado de Don Augusto E.I.R.L." width="1200" height="900" loading="lazy"></div>
             <div class="card__body">
               <h3 data-i18n="p1.name">Harina de pescado</h3>
               <p data-i18n="card.wholesale">Venta al por mayor</p>
               <div class="btn-row">
-                <a href="productos/index.html#harina" class="btn btn--outline" data-i18n="card.more">Conoce más</a>
+                <a href="productos/index.html#harina" class="btn btn--outline"><span data-i18n="card.more">Conoce más</span> <span class="sr" data-i18n="more.harina">sobre la harina de pescado</span></a>
                 <a href="#cotizar" class="btn btn--signal" data-product="harina" data-i18n="card.quote">Cotizar ahora</a>
               </div>
             </div>
           </article>
           <article class="card">
-            <div class="card__media"><img src="images/aceite.jpg" alt="Aceite de pescado dorado con forma de pez" width="1200" height="967" loading="lazy"></div>
+            <div class="card__media"><img src="images/aceite-800.webp" srcset="images/aceite-480.webp 480w, images/aceite-800.webp 800w" sizes="(max-width: 720px) calc(100vw - 32px), 380px" alt="Aceite de pescado dorado con forma de pez" width="1200" height="967" loading="lazy"></div>
             <div class="card__body">
               <h3 data-i18n="p2.name">Aceite de pescado</h3>
               <p data-i18n="card.wholesale">Venta al por mayor</p>
               <div class="btn-row">
-                <a href="productos/index.html#aceite" class="btn btn--outline" data-i18n="card.more">Conoce más</a>
+                <a href="productos/index.html#aceite" class="btn btn--outline"><span data-i18n="card.more">Conoce más</span> <span class="sr" data-i18n="more.aceite">sobre el aceite de pescado</span></a>
                 <a href="#cotizar" class="btn btn--signal" data-product="aceite" data-i18n="card.quote">Cotizar ahora</a>
               </div>
             </div>
@@ -278,11 +282,11 @@
   <footer class="site-footer">
     <div class="wrap footer__grid">
       <div class="footer__brand">
-        <a class="wordmark" href="index.html"><img src="images/logo-don-augusto.svg" alt="Don Augusto" class="logo-img"></a>
+        <a class="wordmark" href="index.html"><img src="images/logo-don-augusto.svg" alt="Don Augusto" width="2313" height="375" class="logo-img"></a>
         <p data-i18n="foot.tag">Harina y aceite de pescado del mar peruano, al por mayor.</p>
       </div>
       <nav aria-label="Pie de página">
-        <h4 data-i18n="foot.nav">Navegación</h4>
+        <h2 data-i18n="foot.nav">Navegación</h2>
         <ul>
           <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
           <li><a href="sobre-nosotros/index.html" data-i18n="nav.aboutLong">Sobre nosotros</a></li>
@@ -292,7 +296,7 @@
         </ul>
       </nav>
       <div>
-        <h4 data-i18n="foot.contact">Contacto</h4>
+        <h2 data-i18n="foot.contact">Contacto</h2>
         <ul>
           <li><a href="#" data-wa="Hola, quisiera información sobre los productos de Don Augusto.">WhatsApp: 983 049 892</a></li>
           <li><address class="footer__address">Calle Mario Bardelli 295 E-18, 1.er piso, Chancay, Huaral – Lima</address></li>

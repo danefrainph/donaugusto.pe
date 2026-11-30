@@ -29,6 +29,7 @@ const EN = {
   "about.title": "A Peruvian company selling what it knows: the sea off its coast",
   "about.text": "Don Augusto E.I.R.L. was founded on August 20, 2020. Since then we have supplied companies that want to raise the quality of their balanced feed with Peruvian fishery inputs. We are an eco-friendly company, committed to caring for the Peruvian sea our products come from.",
   "about.more": "Learn more",
+  "more.about": "about us", "more.harina": "about fish meal", "more.aceite": "about fish oil",
   "about.mission.title": "Our mission",
   "about.mission.text": "To offer Peruvian sea products of the highest quality, meet our customers' expectations and earn their trust in the domestic and international market.",
 
@@ -125,6 +126,9 @@ const ZH = {
   "about.title": "一家秘鲁企业，经营它最了解的东西：家乡海岸的大海",
   "about.text": "Don Augusto E.I.R.L. 成立于 2020 年 8 月 20 日。自成立以来，我们为希望以秘鲁渔业原料提升配合饲料品质的企业供货。我们是一家环保友好型企业，致力于保护孕育我们产品的秘鲁海洋。",
   "about.more": "了解更多",
+  "more.about": "关于我们",
+  "more.harina": "鱼粉",
+  "more.aceite": "鱼油",
   "about.mission.title": "我们的使命",
   "about.mission.text": "提供最高品质的秘鲁海洋产品，满足客户期望，赢得国内及国际市场的信任。",
   "prod.title": "了解我们的产品",
@@ -342,8 +346,19 @@ function cacheSpanish() {
   });
 }
 
+// La fuente china pesa mucho: se pide solo cuando el sitio está en chino
+function loadChineseFont() {
+  if (document.getElementById("font-zh")) return;
+  const link = document.createElement("link");
+  link.id = "font-zh";
+  link.rel = "stylesheet";
+  link.href = "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;800&display=swap";
+  document.head.appendChild(link);
+}
+
 function applyLang(next) {
   lang = next;
+  if (next === "zh") loadChineseFont();
   document.documentElement.lang = HTML_LANG[next] || next;
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
   document.querySelectorAll("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === next)));
@@ -492,7 +507,7 @@ function setupUI() {
   nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", close));
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
 
-  onScroll();
+  requestAnimationFrame(onScroll);
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", onScroll);
 
