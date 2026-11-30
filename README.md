@@ -32,6 +32,9 @@ cotización, pie de página) y al final los propios de esa página. El JS es el 
 El sitio usa las copias `.webp` (livianas) de esas fotos. Si cambias un `.jpg`, genera de nuevo sus `.webp`:
 `hero-900`, `hero-1600`, `harina-480`, `harina-800`, `aceite-480`, `aceite-800`.
 
+## Fuente
+`fonts/archivo-latin.woff2` es Archivo (licencia SIL OFL), alojada en el sitio. La fuente china se pide a Google Fonts solo en 中文.
+
 ## Idiomas
 Español, inglés y chino mandarín (simplificado). El selector ES / EN / 中文 está en el pie de página.
 El sitio se abre solo en inglés o chino si el navegador del visitante está en ese idioma, y recuerda la elección.
